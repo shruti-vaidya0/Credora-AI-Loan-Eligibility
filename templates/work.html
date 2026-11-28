@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>work</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+<link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" style="background-color: #0b1f3a;">
+    <div class="container" ><a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none"><i class="bi bi-bank2 fs-3 me-2 text-white"></i><span class="fs-4">Credora</span> </a> <ul class="nav nav-pills"> <li class="nav-item"><a href="{{ url_for('home') }}"class="nav-link text-white" >Home</a></li> <li class="nav-item"><a href="{{ url_for('check') }}" class="nav-link text-white">Check Eligibility</a></li> <li class="nav-item "><a href="{{ url_for('about') }}" class="nav-link text-white">About Us</a></li><li class="nav-item"><a href="{{ url_for('work') }}" class="nav-link text-white">How It Works</a></li> <li class="nav-item"><a href="{{ url_for('learn') }}" class="nav-link text-white">Learn More</a></li></ul> </div></nav>
+
+<section style="background-color: #f5f8ff;">
+    <div class="container py-5"> <h2 class="pb-2 "align="center">How It Works</h2> <p align="center">Our Loan Prediction system uses advanced machine learning to analyze your financial details and predict your loan eligibility in just a few simple steps.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5"> <div class="col d-flex align-items-start"> <div class="card h-100 shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-person-circle fs-1 text-primary mb-3"></i><h3 class="fw-bold mb-0 fs-4 text-body-emphasis">1. Enter your Name</h3> <p>Fill in your personal, financial and employment information in the form.</p> </div> </div> <div class="col d-flex align-items-start"> <div class="card h-100 shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-cpu-fill fs-1 text-primary mb-3"></i> <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">2. Our Model Analyzes</h3> <p>The system uses machine learning algorithms to analyze your data and calculate risk.</p> </div> </div> <div class="col d-flex align-items-start"> <div class="card h-100 shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-check-circle-fill fs-1 text-success mb-3"></i><h3 class="fw-bold mb-0 fs-4 text-body-emphasis">3. Get Your Result</h3> <p>Within seconds, you'll receive a loan eligibility prediction and confidence score.</p> </div> </div> <div class="col d-flex align-items-start"> <div class="card h-100 shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-lightbulb-fill fs-1 text-warning mb-3"></i><h3 class="fw-bold mb-0 fs-4 text-body-emphasis">4. Make Informed Decisions</h3> <p>Use the result to plan your finances and take the next step towards your goals.</p> </div> </div> </div></div></section>
+
+
+<footer class="py-3 my-4" style="background-color: #0b1f3a; color: white;"> <ul class="nav justify-content-center border-bottom pb-3 mb-3"> <li class="nav-item"><a href="{{ url_for('home') }}" class="nav-link px-2 text-white">Home</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Features</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Pricing</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">FAQs</a></li> <li class="nav-item"><a href="{{ url_for('about') }}" class="nav-link px-2 text-white">About</a></li> </ul> <p class="text-center text-white">© 2025 Company, Inc</p> </footer>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

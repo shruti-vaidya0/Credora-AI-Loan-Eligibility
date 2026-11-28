@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Credora</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #24364b;
+            background-color: #ffffff;
+        }
+        /* ================= NAVBAR ================= */
+
+        .brand-icon {
+            font-size: 30px;
+            color: #4da3ff;
+        }
+        .brand-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+        }
+        .active-link {
+            background-color: #1769e0;
+        }
+        .about-hero {
+            background-color: #f5f8ff;
+            padding: 80px 0;
+        }
+        .about-title {
+            color: #0b1f3a;
+            font-size: 48px;
+            font-weight: 700;
+        }
+        .about-title span {
+            color: #1769e0;
+        }
+        .about-subtitle {
+            color: #1769e0;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .about-text {
+            color: #53677d;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+        .about-image {
+            max-height: 420px;
+            object-fit: contain;
+        }
+        .section {
+            padding: 75px 0;
+        }
+        .section-light {
+            background-color: #f5f8ff;
+        }
+        .section-title {
+            color: #0b1f3a;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #60758c;
+            line-height: 1.7;
+        }
+        .feature-card {
+            background-color: white;
+            border: 1px solid #e4ebf5;
+            border-radius: 15px;
+            padding: 30px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(11, 31, 58, 0.10);
+        }
+        .feature-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 12px;
+            background-color: #e8f1ff;
+            color: #1769e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+        .feature-card h3 {
+            color: #0b1f3a;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .feature-card p {
+            color: #65788c;
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+        .objective-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        .objective-title {
+            color: #0b1f3a;
+            font-size: 38px;
+            font-weight: 700;
+        }
+        .objective-text {
+            color: #53677d;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+        .objective-box {
+            background-color: #f5f8ff;
+            border-left: 5px solid #1769e0;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 25px;
+     }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" style="background-color: #0b1f3a;">
+    <div class="container" ><a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none"><i class="bi bi-bank2 fs-3 me-2 text-white"></i><span class="fs-4">Credora</span> </a> <ul class="nav nav-pills"> <li class="nav-item"><a href="{{ url_for('home') }}"class="nav-link text-white" >Home</a></li> <li class="nav-item"><a href="{{ url_for('check') }}" class="nav-link text-white">Check Eligibility</a></li> <li class="nav-item "><a href="{{ url_for('about') }}" class="nav-link text-white">About Us</a></li><li class="nav-item"><a href="{{ url_for('work') }}" class="nav-link text-white">How It Works</a></li> <li class="nav-item"><a href="{{ url_for('learn') }}" class="nav-link text-white">Learn More</a></li></ul> </div></nav>
+<section class="about-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="about-subtitle">
+                    About Credora
+                </div>
+                <h1 class="about-title">
+                    Smart Loan Assessment
+                    <span>Made Simple</span>
+                </h1>
+                <p class="about-text mt-4">
+                    Credora is a web-based loan assessment system designed
+                    to simplify the initial loan eligibility evaluation
+                    process.
+                </p>
+                <p class="about-text">
+                    The system allows users to provide their personal,
+                    financial and employment information and receive an
+                    automated preliminary assessment using machine
+                    learning technology.
+                </p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="{{ url_for('static',
+                filename='images/side.png') }}"
+                     class="img-fluid about-image"
+                     alt="Credora Loan Assessment">
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section section-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">
+                What Our System Offers
+            </h2>
+            <p class="section-description mt-3">
+                Credora combines a simple user interface with
+                machine learning to make preliminary loan assessment
+                faster, easier and more accessible.
+            </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+                    <h3>
+                        Easy Loan Application
+                    </h3>
+                    <p>
+                        Users can submit their personal, financial
+                        and employment information through a simple
+                        and structured application form.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h3>
+                        Automated Eligibility Prediction
+                    </h3>
+                    <p>
+                        A trained machine learning model analyzes
+                        the submitted information and generates a
+                        preliminary loan eligibility prediction.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <h3>
+                        Fast Results
+                    </h3>
+                    <p>
+                        The automated assessment provides results
+                        quickly, reducing the need for manual
+                        calculations during the initial evaluation.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-person-check"></i>
+                    </div>
+                    <h3>
+                        Simple User Experience
+                    </h3>
+                    <p>
+                        The interface is designed to make the
+                        application and prediction process easy
+                        to understand and navigate.
+                    </p>
+                </div>
+            </div>
+     <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-bar-chart-line"></i>
+                    </div>
+                    <h3>
+                        Data-Driven Assessment
+                    </h3>
+                    <p>
+                        Applicant information is processed using
+                        machine learning techniques to support
+                        consistent preliminary assessment.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <h3>
+                        Consistent Evaluation
+                    </h3>
+                    <p>
+                        The system applies the trained model
+                        consistently to the information provided
+                        by each applicant.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="objective-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6 text-center">
+                <img src="{{ url_for('static',
+                filename='images/objective.png') }}"
+                     class="img-fluid"
+                     alt="Loan Assessment Objective"
+                     style="max-height:400px;">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="objective-title">
+                    Our Objective
+                </h2>
+                <p class="objective-text mt-4">
+                    Our objective is to demonstrate how machine
+                    learning and web technologies can be integrated
+                    into a loan assessment system to make the
+                    initial evaluation process more efficient,
+                    accessible and user-friendly.
+                </p>
+                <div class="objective-box">
+                    <strong style="color:#0b1f3a;">
+                        Our Approach
+                    </strong>
+                    <p class="mb-0 mt-2" style="color:#60758c;">
+                        We combine a user-friendly web interface
+                        with a trained machine learning model to
+                        provide an automated preliminary assessment
+                        based on applicant information.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer class="py-3 my-4" style="background-color: #0b1f3a; color: white;"> <ul class="nav justify-content-center border-bottom pb-3 mb-3"> <li class="nav-item"><a href="{{ url_for('home') }}" class="nav-link px-2 text-white">Home</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Features</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Pricing</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-white">FAQs</a></li> <li class="nav-item"><a href="{{ url_for('about') }}" class="nav-link px-2 text-white">About</a></li> </ul> <p class="text-center text-white">© 2025 Company, Inc</p> </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
