@@ -1,3 +1,27 @@
 # Default ignored files
 /shelf/
 /workspace.xml
+
+# Python files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+*.egg-info/
+.idea/
+.coverage
+htmlcov/
+
+# IDE configuration
+.idea/
+*.iml
+inspectionProfiles/
+misc.xml
+modules.xml
+shelf/
+workspace.xml
+
+/train.csv
+/static/images/my.png
